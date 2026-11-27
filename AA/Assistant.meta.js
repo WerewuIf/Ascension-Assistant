@@ -1,14 +1,15 @@
 // ==UserScript==
 // @name         Ascension Assistant
 // @namespace    https://example.local/
-// @version      3.8.1
+// @version      4.0.0
 // @description  Multi-tab helper for Infinite Ascension
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @grant        GM_openInTab
-// @grant        GM_xmlhttpRequest
-// @grant         GM_addValueChangeListener
+// @grant        GM_addValueChangeListener
 // @grant        window.close
+// @grant        GM_xmlhttpRequest
+// @grant        GM_info
 // @grant        unsafeWindow
 // @connect      raw.githubusercontent.com
 // @match        https://discord.com/*
